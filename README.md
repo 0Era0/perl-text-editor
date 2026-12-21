@@ -22,6 +22,7 @@ Copia edit.pl a $HOME/.local/bin (en tu caso, por ejemplo, ~/.local/bin/edit.pl)
 bash
 mkdir -p "$HOME/.local/bin"
 cp edit.pl "$HOME/.local/bin/"
+
 Opción B — Directorio del sistema:
 
 Copia el archivo a /usr/local/bin o /usr/bin (requiere permisos de administrador):
@@ -29,8 +30,6 @@ Copia el archivo a /usr/local/bin o /usr/bin (requiere permisos de administrador
 bash
 sudo cp edit.pl /usr/local/bin/edit
 
-
-> Esta documentación corresponde al archivo Perl fuente, no al binario portable.
 
 ## 1. Características principales
 
