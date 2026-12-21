@@ -10,8 +10,7 @@ Editor de texto para terminal escrito en **Perl**. El archivo principal es `edit
 
 <img width="1280" height="1024" alt="aa" src="https://github.com/user-attachments/assets/b439eae1-0076-47d2-b117-c1d6ac1abb22" />
 
-<img width="1280" height="1024" alt="aa" src="https://github.com/user-attachments/assets/a4622dc4-05d5-4d0d-964d-9c44a37687ab" />
-
+<img width="1280" height="1024" alt="aa" src="https://github.com/user-attachments/assets/51302b3e-86fa-47e9-902a-1f953daedd26" />
 
 ## 📦 Instalación
 
