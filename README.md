@@ -6,6 +6,13 @@ Editor de texto para terminal escrito en **Perl**. El archivo principal es `edit
 
 ---
 
+<img width="1280" height="1024" alt="aa" src="https://github.com/user-attachments/assets/a31ea91e-681c-4d5c-b7dc-fc2e9c6cf008" />
+
+<img width="1280" height="1024" alt="aa" src="https://github.com/user-attachments/assets/b439eae1-0076-47d2-b117-c1d6ac1abb22" />
+
+<img width="1280" height="1024" alt="aa" src="https://github.com/user-attachments/assets/a4622dc4-05d5-4d0d-964d-9c44a37687ab" />
+
+
 ## 📦 Instalación
 
 ### 1. Colocar el ejecutable
