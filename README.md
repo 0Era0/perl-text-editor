@@ -1,6 +1,19 @@
-# Editor de texto en Perl con ncurses
+# 📝 Editor de texto en Perl con ncurses
 
-Editor de texto para terminal escrito en Perl. El archivo principal es `edit.pl`. Esta documentación describe **el código fuente del editor**, cómo instalar sus módulos, cómo ejecutarlo, sus atajos, sus funciones internas, la configuración, el autoguardado, el plegado, el soporte Unicode, el panel de archivos, las guías por tipo de archivo, el resaltado de sintaxis y las limitaciones conocidas.
+Editor de texto para terminal escrito en **Perl**. El archivo principal es `edit.pl`. Esta documentación describe el código fuente del editor: cómo instalar sus módulos, cómo ejecutarlo, sus atajos de teclado, funciones internas, configuración, autoguardado, plegado de código, soporte Unicode, panel de archivos, guías por tipo de archivo, resaltado de sintaxis y limitaciones conocidas.
+
+> ⚠️ **Nota:** Esta documentación corresponde al archivo fuente en Perl (`edit.pl`), no a un binario portable precompilado.
+
+---
+
+## 📦 Instalación
+
+### 1. Colocar el ejecutable
+
+El archivo `edit.pl` debe tener permisos de ejecución y ubicarse en el directorio de binarios de tu usuario, o bien en el directorio `bin` del sistema:
+
+```bash
+chmod +x edit.pl
 
 > Esta documentación corresponde al archivo Perl fuente, no al binario portable.
 
