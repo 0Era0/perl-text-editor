@@ -15,6 +15,21 @@ El archivo `edit.pl` debe tener permisos de ejecución y ubicarse en el director
 ```bash
 chmod +x edit.pl
 
+Opción A — Directorio de usuario (recomendado):
+
+Copia edit.pl a $HOME/.local/bin (en tu caso, por ejemplo, ~/.local/bin/edit.pl). Si la carpeta no existe, créala primero:
+
+bash
+mkdir -p "$HOME/.local/bin"
+cp edit.pl "$HOME/.local/bin/"
+Opción B — Directorio del sistema:
+
+Copia el archivo a /usr/local/bin o /usr/bin (requiere permisos de administrador):
+
+bash
+sudo cp edit.pl /usr/local/bin/edit
+
+
 > Esta documentación corresponde al archivo Perl fuente, no al binario portable.
 
 ## 1. Características principales
