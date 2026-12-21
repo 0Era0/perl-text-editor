@@ -3600,3 +3600,5 @@ Los trozos variables que son a su vez textos conocidos (por ejemplo `todo el doc
 | Un texto sigue en español | Falta en el diccionario: se añade al bloque de datos o a un `.lang`. |
 | Mi paquete no aparece | Revisar que el archivo termine en `.lang`, que tenga `code:` y que esté en `lang/` o en `lang_dir`; luego `language reload`. |
 | Quiero borrar lo guardado | `reset`. |
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Apoya%20el%20proyecto-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/0era0)
