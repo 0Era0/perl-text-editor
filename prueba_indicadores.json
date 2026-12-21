@@ -1,0 +1,41 @@
+{
+    "aplicacion": {
+        "nombre": "Editor de prueba",
+        "version": "1.0.0",
+        "activa": true,
+        "ventana": {
+            "ancho": 1280,
+            "alto": 720,
+            "tema": "oscuro"
+        },
+        "usuarios": [
+            {
+                "id": 1,
+                "nombre": "Ana",
+                "roles": [
+                    "admin",
+                    "editor"
+                ]
+            },
+            {
+                "id": 2,
+                "nombre": "Luis",
+                "roles": [
+                    "lector"
+                ]
+            }
+        ]
+    },
+
+    "servidores": {
+        "desarrollo": {
+            "host": "localhost",
+            "puerto": 8080
+        },
+        "produccion": {
+            "host": "example.org",
+            "puerto": 443,
+            "ssl": true
+        }
+    }
+}
